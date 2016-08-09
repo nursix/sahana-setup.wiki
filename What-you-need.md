@@ -1,6 +1,11 @@
 # Components of a Sahana Instance
 
+The following diagram illustrates the structure and components of a Sahana instance, as well as the order in which they should be installed and configured.
+
 ![Architecture of a Sahana Eden instance](https://cloud.githubusercontent.com/assets/1257183/17529377/50c89e66-5e73-11e6-919f-43f1204e1864.png)
+
+>- The components in the **pink** boxes are _required_ for **all** Sahana installations.
+>- The _additional_ components in the **grey** boxes are **recommended** for production systems.
 
 ## 1. Python
 
