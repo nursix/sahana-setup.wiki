@@ -29,9 +29,7 @@ If you want to use Sahana with an external database system (MySQL or PostgreSQL)
 
 Sahana's program code is provided on [GitHub](http://github.com/sahana/eden).
 
-To install Sahana, and for later code upgrades, you need a tool called **Git** that can access the GitHub repository and manage the different versions.
-
-If you plan to customize or develop Sahana, and to share your modifications on GitHub, then you will also need Git.
+To **install** Sahana (and for later code upgrades) you need a tool called **Git** that can access the GitHub repository and manage the different versions.
 
 ## 3. web2py
 
@@ -51,7 +49,7 @@ Python comes with a built-in database system called SQLite.
 
 **SQLite** is sufficient for a local instance with only a single user at a time, e.g. if you want to **develop** or test Sahana, or if you're primarily using it **offline** in the field. To use Sahana with SQLite, there is nothing you need to install.
 
-However, for a multi-user production server, you should install an external database system, i.e. either **MySQL** or **PostgreSQL**.
+However, for a multi-user **production server**, you should install an external database system, i.e. either **MySQL** or **PostgreSQL**.
 
 PostgreSQL additionally provides the _PostGIS_ extension to speed up mapping tasks, which makes it the database system of choice for most Sahana production systems.
 
