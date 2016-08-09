@@ -1,4 +1,4 @@
-# What you need
+# Components of a Sahana Instance
 
 ![Architecture of a Sahana Eden instance](https://cloud.githubusercontent.com/assets/1257183/17529377/50c89e66-5e73-11e6-919f-43f1204e1864.png)
 
@@ -51,3 +51,7 @@ However, for a multi-user production server, you should install an external data
 PostgreSQL additionally provides the _PostGIS_ extension to speed up mapping tasks, which makes it the database system of choice for most Sahana production systems.
 
 ## 6. Web Server (for web access)
+
+If you want users to access Sahana from remote, i.e. via the internet (world wide web) or an intranet, then you need to install a web server - a component that delivers web contents over the network.
+
+Recommended front-end web servers for Sahana production systems are either **Cherokee** or **Apache HTTPd**.
