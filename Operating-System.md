@@ -7,15 +7,16 @@ If you are planning to having users accessing your Sahana instance from remote, 
 The operating system of choice for a web instance is **Linux**.
 
 You can choose any Linux distribution you like - as long as it's Debian ;)
-- if you have a choice - choose **Debian**
-- if you want to run our scripts - get **Debian**
-- in case of **urgency**, spare yourself any potential trouble - go with **Debian**
+- if you have a choice - take **Debian**
+- in case of **urgency**, spare yourself any potential trouble - get **Debian**
 - if you need long-term stability and security, you're best off with **Debian**
-- if you are lazy or uncertain, then you should install **Debian**
+- if you are lazy or uncertain, then you should go with **Debian**
 
 In all other cases - please send us your installation scripts, instructions, and advice. We're keen to hear how it went for you.
 
-Make sure you have SSH access to the system.
+Our installation scripts are suitable for Debian 7 and 8.
+
+Make sure you have SSH access to the system!
 
 ## Local Instance
 
