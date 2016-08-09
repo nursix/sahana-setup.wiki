@@ -1,0 +1,29 @@
+# Operating System for a Sahana Instance
+
+## Web Instance
+
+If you are planning to having users accessing your Sahana instance from remote, i.e. over the internet (world wide web) or an intranet, then you want to set up a **web instance**.
+
+The operating system of choice for a web instance is **Linux**.
+
+You can choose any Linux distribution you like - as long as it's Debian ;)
+- if you have a choice - get **Debian**
+- if you want to run our scripts - install **Debian**
+- in case of **urgency**, spare yourself any potential trouble - go with **Debian**
+- if you need long-term stability and security, you're best off with **Debian**
+- if you are lazy or uncertain, then you should choose **Debian**
+
+In all other cases - please send us your installation scripts, instructions, and advice. We're keen to hear how it went for you.
+
+Make sure you have SSH access to the system.
+
+## Local Instance
+
+If you want to install Sahana on your local computer in order to customize/develop it, or because you're primarily working offline in the field, then you want to set up a **local instance**.
+
+In principle, local instances can run on any operating system can run a Python interpreter and a web browser. However, for both installation and development you will need additional tools, and should therefore choose an operating system that provides/supports those too.
+
+The most commonly used operating systems for a local Sahana instance are therefore:
+- **Linux**
+- **Windows**
+- **(Mac OS X)**
