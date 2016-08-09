@@ -1,4 +1,4 @@
-# Components of a Sahana Instance
+# What you need to install
 
 The following diagram illustrates the structure and components of a Sahana instance, as well as the order in which they should be installed and configured.
 
