@@ -55,6 +55,6 @@ PostgreSQL additionally provides the _PostGIS_ extension to speed up mapping tas
 
 ## 6. Web Server (for web access)
 
-If you want users to access Sahana from remote, i.e. via the internet (world wide web) or an intranet, then you need to install a web server - a component that delivers web contents over the network.
+If you are planning to have users **accessing your Sahana instance from remote**, i.e. via the internet (world wide web) or an intranet, then you should install a **web server** - i.e. a component that delivers web contents over the network.
 
 Recommended front-end web servers for Sahana production systems are either **Cherokee** or **Apache HTTPd**.
