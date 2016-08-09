@@ -1,4 +1,4 @@
-# Welcome to the sahana-setup wiki!
+# Welcome to the Sahana Installation wiki!
 
 To install Sahana on a Debian server with Apache+MySQL:
 
