@@ -28,3 +28,5 @@ The most commonly used operating systems for a local Sahana instance are therefo
 - **Linux**
 - **Windows**
 - **(Mac OS X)**
+
+Personally, I am using OpenSuSE Linux. See [[here|Developer Setup#opensuse-leap]] how to install a local Sahana instance on OpenSuSE Leap.
