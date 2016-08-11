@@ -37,7 +37,9 @@ Additional tools or libraries may be needed depending on what exactly you're goi
 
 Since this is my favourite distro for the Linux desktop, here's how you can get up to speed with OpenSuSE Leap-42.1:
 
-Login under your normal account, and make sure you have _bash_ and _zypper_ installed ;) and then:
+Make sure you have _bash_ and _zypper_ installed.
+
+Login under your normal account, and then:
 
   1. Install a programming editor and a web browser, for instance FireFox and Kate:
 
@@ -45,7 +47,7 @@ Login under your normal account, and make sure you have _bash_ and _zypper_ inst
      sudo zypper install kate MozillaFirefox
      ```
 
-  2. Install Python-2.7 interpreter and libraries:
+  2. Install the Python-2.7 interpreter and libraries:
 
      ```
      sudo zypper install python python-lxml python-dateutil python-xlrd python-xlwt python-reportlab python-Shapely python-geos python-tweepy python-pyparsing python-requests
