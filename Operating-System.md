@@ -10,26 +10,26 @@ If you are planning to having users accessing your Sahana instance from remote, 
 The operating system of choice for a web instance is **Linux**.
 
 You can choose any Linux distribution you like - as long as it's Debian ;)
-- if you have a choice - take **Debian**
-- in case of **urgency**, spare yourself any potential trouble - get **Debian**
-- if you need long-term stability and security, you're best off with **Debian**
-- if you are lazy or uncertain, then you should go with **Debian**
+  - if you have a choice - take **Debian**
+  - in case of **urgency**, spare yourself any potential trouble - get **Debian**
+  - if you need long-term stability and security, you're best off with **Debian**
+  - if you are lazy or uncertain, then you should go with **Debian**
 
-In all other cases - please send us your installation scripts, instructions, and advice. We're keen to hear how it went for you.
+In all other cases - please send me your installation scripts, instructions, and advice. I'm keen to hear how it went for you.
 
-Our installation scripts are suitable for Debian 7 and 8.
+My installation scripts are suitable for both Debian 7 (Wheezy) and 8 (Jessie).
 
 Make sure you have SSH access to the system!
 
 ## Local Instance
 
-If you want to install Sahana on your local computer in order to customize/develop it, or because you're primarily working offline in the field, then you want to set up a **local instance**.
+If you want to install Sahana on your **local computer** in order to customize/**develop** it, or because you're primarily working **offline** in the field, then you want to set up a **local instance**.
 
-In principle, local instances can run on any operating system can run a Python interpreter and a web browser. However, for both installation and development you will need additional tools, and should therefore choose an operating system that provides/supports those too.
+In principle, local instances can run on any operating system that can run a Python interpreter and a web browser. However, for both installation and development you will need additional tools, and should therefore choose an operating system that provides/supports those too.
 
 The most commonly used operating systems for a local Sahana instance are therefore:
-- **Linux**
-- **Windows**
-- **(Mac OS X)**
+  - **Linux**
+  - **Windows**
+  - **(Mac OS X)**
 
 Find out [[here|Developer Setup#opensuse]] how to install a local Sahana instance on OpenSuSE Linux.
