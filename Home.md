@@ -5,10 +5,12 @@
 Find out how to...
 
   - [[Install a Sahana production server with MySQL and Apache|With MySQL and Apache]]
+  - [[Set up a development instance on OpenSuSE Leap|Developer Setup#opensuse-leap-421]]
 
 or read more about...
 
   - [[Supported Operating Systems|Operating System]]
   - [[What you need to install|Components]]
+  - [[What you need for a development instance|Developer Setup#what-you-need]]
 
 If all this does not help you, try the [Official Sahana Installation Guidelines](http://eden.sahanafoundation.org/wiki/InstallationGuidelines).
