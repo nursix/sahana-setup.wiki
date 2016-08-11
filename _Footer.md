@@ -1,1 +1,1 @@
-Read more: the official [Sahana Eden wiki](http://eden.sahanafoundation.org)
+Read more on the official [Sahana Eden wiki](http://eden.sahanafoundation.org)
