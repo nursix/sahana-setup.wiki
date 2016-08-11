@@ -5,7 +5,7 @@
 Find out how to...
 
   - [[Install a Sahana production server with MySQL and Apache|With MySQL and Apache]]
-  - [[Set up a development instance on OpenSuSE Leap|Developer Setup#opensuse-leap-421]]
+  - [[Set up a development instance on OpenSuSE Leap|Developer Setup#opensuse-leap]]
 
 or read more about...
 
