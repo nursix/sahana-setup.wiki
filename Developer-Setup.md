@@ -35,7 +35,7 @@ Additional tools or libraries may be needed depending on what exactly you're goi
 
 ## OpenSuSE
 
-Since this is my favourite distro for the Linux desktop, here's how you can get up to speed with OpenSuSE. I have tested this with Leap-42.1, but it should also work with other releases.
+Since this is my favourite distro for the Linux desktop, here's how you can install a local Sahana instance on OpenSuSE. I have tested this with Leap-42.1, but it should also work with other releases.
 
 Make sure you have _bash_ and _zypper_ installed.
 
