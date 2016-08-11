@@ -1,5 +1,8 @@
 # Operating System for a Sahana Instance
 
+  - [[Web Instance|Operating System#web-instance]]
+  - [[Local Instance|Operating System#local-instance]]
+
 ## Web Instance
 
 If you are planning to having users accessing your Sahana instance from remote, i.e. over the internet (world wide web) or an intranet, then you want to set up a **web instance**.
