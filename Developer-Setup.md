@@ -79,5 +79,6 @@ Login under your normal account, and then:
 
 If everything worked as expected, you should now see the Sahana default homepage, and be able to login as `admin@example.com` with password `testing`.
 
+You can find the Sahana code in the `~/sahana/eden` directory. 
 
-
+Hack away!
