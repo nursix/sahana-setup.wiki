@@ -1,8 +1,8 @@
 # Welcome to the Sahana Installation wiki!
 
-To install Sahana on a Debian server with Apache+MySQL:
+To install Sahana on a Debian Wheezy or Jessie server with Apache+MySQL:
 
-1. Login as root via SSH (or login as sudo-user and then do `sudo su -` to become root)
+1. Login as _root_ (or login as a sudo-user and then do `sudo su -` to become _root_)
 2. Download the scripts:
 ```
     wget https://raw.githubusercontent.com/nursix/sahana-setup/master/install-sahana-apache-mysql.sh
@@ -10,9 +10,9 @@ To install Sahana on a Debian server with Apache+MySQL:
 ```
 3. Execute the install script:
 ```
-    install-sahana-apache-mysql.sh
+    ./install-sahana-apache-mysql.sh
 ```
 4. Execute the configuration script:
 ```
-    configure-sahana-apache-mysql.sh
+    ./configure-sahana-apache-mysql.sh
 ```
