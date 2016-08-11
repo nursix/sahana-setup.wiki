@@ -1,4 +1,4 @@
-# Welcome to the Sahana Installation wiki!
+# Welcome to the Sahana-Setup wiki!
 
 ## Sahana on Debian with Apache+MySQL
 
