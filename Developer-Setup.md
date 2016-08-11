@@ -68,7 +68,7 @@ Login under your normal account, and then:
      ./sahana-dev-setup.sh
      ```
 
-  5. Run Eden:
+  5. Start Sahana:
 
      ```
      cd sahana
