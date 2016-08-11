@@ -3,10 +3,10 @@
 For Sahana **development**, even just small tweaks, you should install a Sahana instance on your **local computer**.
 
 Get an overview of...
-  - [[What you need|Developer Setup#What you need]]
+  - [[What you need|Developer Setup#what-you-need]]
 
 Read how to install it on...
-  - [[OpenSuSE Leap 42.1|Developer Setup#OpenSuSE Leap 42.1]]
+  - [[OpenSuSE Leap 42.1|Developer Setup#opensuse-leap-421]]
 
 Good luck!...and don't forget to share your modifications on **GitHub** (especially if you want/need support from other Sahana developers) - read [here](http://eden.sahanafoundation.org/wiki/DeveloperGuidelines/Git) how to do that.
 
