@@ -6,7 +6,7 @@ Get an overview of...
   - [[What you need|Developer Setup#what-you-need]]
 
 Read how to install it on...
-  - [[OpenSuSE Leap 42.1|Developer Setup#opensuse-leap-421]]
+  - [[OpenSuSE Leap 42.1|Developer Setup#opensuse-leap]]
 
 Good luck!...and don't forget to share your modifications on **GitHub** (especially if you want/need support from other Sahana developers) - read [here](http://eden.sahanafoundation.org/wiki/DeveloperGuidelines/Git) how to do that.
 
@@ -33,7 +33,7 @@ If you want to start developing Sahana, then you need the following:
 
 Additional tools or libraries may be needed depending on what exactly you're going to work on, but the above should be good enough to get started.
 
-## OpenSuSE Leap-42.1
+## OpenSuSE Leap
 
 Since this is my favourite distro for the Linux desktop, here's how you can get up to speed with OpenSuSE Leap-42.1:
 
