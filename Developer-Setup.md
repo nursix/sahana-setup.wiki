@@ -1,7 +1,16 @@
-## What you need
+# Sahana Installation for Development
 
+For Sahana **development**, even just small tweaks, you should install a Sahana instance on your **local computer**.
+
+Get an overview of...
   - [[What you need|Developer Setup#What you need]]
+
+Read how to install it on...
   - [[OpenSuSE Leap 42.1|Developer Setup#OpenSuSE Leap 42.1]]
+
+Good luck!...and don't forget to share your modifications on **GitHub** (especially if you want/need support from other Sahana developers) - read [here](http://eden.sahanafoundation.org/wiki/DeveloperGuidelines/Git) how to do that.
+
+## What you need
 
 If you want to start developing Sahana, then you need the following:
 
