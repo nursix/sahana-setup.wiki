@@ -1,3 +1,7 @@
+# Installing Sahana with MySQL and Apache
+
+  [[Debian|With MySQL and Apache#debian]]
+
 ## Debian
 
 To install Sahana on a Debian Wheezy or Jessie server with Apache+MySQL:
