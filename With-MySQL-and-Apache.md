@@ -1,4 +1,4 @@
-# Installing Sahana with MySQL and Apache
+# Sahana with MySQL and Apache
 
   - [[Debian|With MySQL and Apache#debian]]
 
