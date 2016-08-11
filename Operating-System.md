@@ -5,7 +5,7 @@
 
 ## Web Instance
 
-If you are planning to having users accessing your Sahana instance from remote, i.e. over the internet (world wide web) or an intranet, then you want to set up a **web instance**.
+If you are planning to have users accessing your Sahana instance from remote, i.e. over the internet (world wide web) or an intranet, then you want to set up a **web instance**.
 
 The operating system of choice for a web instance is **Linux**.
 
@@ -23,7 +23,7 @@ Make sure you have SSH access to the system!
 
 ## Local Instance
 
-If you want to install Sahana on your **local computer** in order to customize/**develop** it, or because you're primarily working **offline** in the field, then you want to set up a **local instance**.
+If you want to install Sahana on your local computer in order to customize/**develop** it, or because you're primarily working **offline** in the field, then you want to set up a **local instance**.
 
 In principle, local instances can run on any operating system that can run a Python interpreter and a web browser. However, for both installation and development you will need additional tools, and should therefore choose an operating system that provides/supports those too.
 
