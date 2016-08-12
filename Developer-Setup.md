@@ -64,16 +64,20 @@ Login under your normal account, and then:
      sudo zypper install wget sed git
      ```
 
-  4. Download and execute my setup script:
+  4. Download my setup script and make it executable:
 
      ```
-     cd
      wget https://raw.githubusercontent.com/nursix/sahana-setup/master/dev/opensuse/sahana-dev-setup.sh
      chmod +x sahana-dev-setup.sh
-     ./sahana-dev-setup.sh
      ```
 
-  5. Start Sahana:
+  5. Run the setup script (_replace [username] with your GitHub username!_):
+
+     ```
+     ./sahana-dev-setup.sh ~/sahana git://github.com/[username]/eden.git
+     ```
+
+  6. Start Sahana:
 
      ```
      cd sahana
