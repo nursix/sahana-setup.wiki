@@ -42,6 +42,8 @@ Here is a checklist what you need to start developing Sahana:
 
 Since this is my favourite distro for the Linux desktop, here's how you can install a local Sahana instance on OpenSuSE. I have tested this with Leap-42.1, but it should also work with other releases.
 
+This assumes that you have a [GitHub](http://github.com) account, and a fork of [Sahana Eden](https://github.com/sahana/eden). If you don't have these things yet, then now is the time to get them.
+
 Make sure you have _bash_ and _zypper_ installed.
 
 Login under your normal account, and then:
@@ -71,7 +73,7 @@ Login under your normal account, and then:
      chmod +x sahana-dev-setup.sh
      ```
 
-  5. Run the setup script (_replace [username] with your GitHub username!_):
+  5. Run the setup script (replace [username] with your GitHub username!):
 
      ```
      ./sahana-dev-setup.sh ~/sahana git://github.com/[username]/eden.git
