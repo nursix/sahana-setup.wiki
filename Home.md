@@ -10,7 +10,7 @@ Find out how to...
 or read more about...
 
   - [[Supported Operating Systems|Operating System]]
-  - [[What you need to install|Components]]
+  - [[The components of a Sahana instance|Components]]
   - [[What you need if you want to develop Sahana|Developer Setup#what-you-need]]
 
 If all this does not help you, try the [Official Sahana Installation Guidelines](http://eden.sahanafoundation.org/wiki/InstallationGuidelines).
