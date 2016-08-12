@@ -63,7 +63,7 @@ Login under your normal account, and then:
 
      ```
      cd
-     wget https://raw.githubusercontent.com/nursix/sahana-setup/master/sahana-dev-setup.sh
+     wget https://raw.githubusercontent.com/nursix/sahana-setup/master/dev/opensuse/sahana-dev-setup.sh
      chmod +x sahana-dev-setup.sh
      ./sahana-dev-setup.sh
      ```
