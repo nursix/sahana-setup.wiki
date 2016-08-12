@@ -10,16 +10,16 @@ To install Sahana on a Debian Wheezy or Jessie server with Apache+MySQL:
 2. Download the scripts:
 
   ```
-  wget https://raw.githubusercontent.com/nursix/sahana-setup/master/install-sahana-apache-mysql.sh
-  wget https://raw.githubusercontent.com/nursix/sahana-setup/master/configure-sahana-apache-mysql.sh
+  wget https://raw.githubusercontent.com/nursix/sahana-setup/master/prod/debian/apache-mysql-install.sh
+  wget https://raw.githubusercontent.com/nursix/sahana-setup/master/prod/debian/apache-mysql-configure.sh
   ```
 3. Execute the install-script:
 
   ```
-  ./install-sahana-apache-mysql.sh
+  ./apache-mysql-install.sh
   ```
 4. Execute the configure-script:
 
   ```
-  ./configure-sahana-apache-mysql.sh
+  ./apache-mysql-configure.sh
   ```
