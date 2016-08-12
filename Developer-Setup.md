@@ -12,26 +12,31 @@ Good luck!...and don't forget to share your modifications on **GitHub** (especia
 
 ## What you need
 
-If you want to start developing Sahana, then you need the following:
+Here is a checklist what you need to start developing Sahana:
 
-  - Programming Editor
-  - Web Browser
-  - Python-2.7 interpreter
-  - Python-2.7 libraries:
-    - python-lxml
-    - python-dateutil
-    - python-xlrd
-    - python-xlwt
-    - python-reportlab
-    - python-Shapely 
-    - python-geos
-    - python-pyparsing
-    - python-requests
-  - Git
-  - web2py and PyDAL (from GitHub)
-  - Sahana Eden (from GitHub)
+  1. Install these software packages on your local computer:
+     - a **Programming Editor** (of your choice)
+     - a modern **Web Browser** (of your choice, e.g. FireFox)
+     - **Python-2.7 interpreter**
+     - **Python-2.7 libraries**:
+       - python-lxml
+       - python-dateutil
+       - python-xlrd
+       - python-xlwt
+       - python-reportlab
+       - python-Shapely 
+       - python-geos
+       - python-pyparsing
+       - python-requests
+     - **Git**
 
-Additional tools or libraries may be needed depending on what exactly you're going to work on, but the above should be good enough to get started.
+  2. Get a **GitHub account** (if you don't have one yet): http://github.com
+
+  3. Login to GitHub, and **fork https://github.com/sahana/eden**
+
+  4. Set up a local Sahana instance:
+     - **web2py and PyDAL** (from GitHub)
+     - **Sahana Eden** (from your GitHub fork)
 
 ## OpenSuSE
 
