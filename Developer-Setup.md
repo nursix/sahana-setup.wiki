@@ -14,7 +14,9 @@ Good luck!...and don't forget to share your modifications on **GitHub** (especia
 
 Here is a checklist what you need to start developing Sahana:
 
-  1. Install these software packages on your local computer:
+  1. If you want to be able to publish your modifications on GitHub, then you should get a **GitHub account at http://github.com**, and then **fork Sahana at https://github.com/sahana/eden**
+
+  2. Install these software packages on your local computer:
      - a **Programming Editor** (of your choice)
      - a modern **Web Browser** (of your choice, e.g. FireFox)
      - **Python-2.7 interpreter**
@@ -30,11 +32,7 @@ Here is a checklist what you need to start developing Sahana:
        - python-requests
      - **Git**
 
-  2. Get a **GitHub account** (if you don't have one yet): http://github.com
-
-  3. Login to GitHub, and **fork https://github.com/sahana/eden**
-
-  4. Set up a local Sahana instance:
+  3. Set up a local Sahana instance:
      - **web2py and PyDAL** (from GitHub)
      - **Sahana Eden** (from your GitHub fork)
 
@@ -42,38 +40,38 @@ Here is a checklist what you need to start developing Sahana:
 
 Since this is my favourite distro for the Linux desktop, here's how you can install a local Sahana instance on OpenSuSE. I have tested this with Leap-42.1, but it should also work with other releases.
 
-This assumes that you have a **[GitHub](http://github.com) account**, and a **fork of [Sahana Eden](https://github.com/sahana/eden)**. If you don't have these things yet, then _now_ is the time to get them.
-
 Make sure you have _bash_ and _zypper_ installed.
 
 Login under your normal account, and then:
 
-  1. Install a programming editor and a web browser, for instance FireFox and Kate:
+  1. If you want to be able to publish your modifications on GitHub, then you should get a **GitHub account at http://github.com**, and then **fork Sahana at https://github.com/sahana/eden**
+
+  2. Install a programming editor and a web browser, for instance FireFox and Kate:
 
      ```
      sudo zypper install kate MozillaFirefox
      ```
 
-  2. Install the Python-2.7 interpreter and libraries:
+  3. Install the Python-2.7 interpreter and libraries:
 
      ```
      sudo zypper install python python-lxml python-dateutil python-xlrd python-xlwt python-reportlab python-Shapely python-geos python-tweepy python-pyparsing python-requests
      ```
 
-  3. Install some tools:
+  4. Install some tools:
 
      ```
      sudo zypper install wget sed git
      ```
 
-  4. Download my setup script and make it executable:
+  5. Download my setup script and make it executable:
 
      ```
      wget https://raw.githubusercontent.com/nursix/sahana-setup/master/dev/opensuse/sahana-dev-setup.sh
      chmod +x sahana-dev-setup.sh
      ```
 
-  5. Run the setup script (replace [username] with your GitHub username!):
+  6. Run the setup script (replace [username] with your GitHub username, or omit the `git:` URL if you don't have a Sahana fork):
 
      ```
      ./sahana-dev-setup.sh ~/sahana git://github.com/[username]/eden.git
