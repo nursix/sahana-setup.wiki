@@ -14,9 +14,7 @@ Good luck!...and don't forget to share your modifications on **GitHub** (especia
 
 Here is a checklist what you need to start developing Sahana:
 
-  1. If you want to be able to publish your modifications on GitHub, then you should get a **GitHub account at http://github.com**, and then **fork Sahana at https://github.com/sahana/eden**
-
-  2. Install these software packages on your local computer:
+  1. Install these software packages on your local computer:
      - a **Programming Editor** (of your choice)
      - a modern **Web Browser** (of your choice, e.g. FireFox)
      - **Python-2.7 interpreter**
@@ -32,61 +30,71 @@ Here is a checklist what you need to start developing Sahana:
        - python-requests
      - **Git**
 
+  2. If you want to be able to publish your modifications on GitHub:
+     - Get a **GitHub account at http://github.com** (unless you already have one)
+     - Configure **Git**:
+       - [Setting up Git](https://help.github.com/articles/set-up-git)
+       - [Generating SSH keys](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/#generating-a-new-ssh-key)
+     - Fork **Sahana at https://github.com/sahana/eden**
+       - [Fork a Repo](https://help.github.com/articles/fork-a-repo)
+
   3. Set up a local Sahana instance:
      - **web2py and PyDAL** (from GitHub)
      - **Sahana Eden** (from your GitHub fork)
 
 ## OpenSuSE
 
-Since this is my favourite distro for the Linux desktop, here's how you can install a local Sahana instance on OpenSuSE. I have tested this with Leap-42.1, but it should also work with other releases.
+Since this is my favourite distro for the Linux desktop, here's how you can install a local Sahana instance on OpenSuSE. I have tested this with Leap-42.1, but it should also work with other releases. Make sure you have _bash_ and _zypper_ installed.
 
-Make sure you have _bash_ and _zypper_ installed.
+  1. Install the necessary software packages:
+     - Programming editor and web browser, for instance FireFox and Kate:
 
-Login under your normal account, and then:
+       ```
+       sudo zypper install kate MozillaFirefox
+       ```
+     - Python-2.7 interpreter and libraries:
 
-  1. If you want to be able to publish your modifications on GitHub, then you should get a **GitHub account at http://github.com**, and then **fork Sahana at https://github.com/sahana/eden**
+       ```
+       sudo zypper install python python-lxml python-dateutil python-xlrd python-xlwt python-reportlab python-Shapely python-geos python-tweepy python-pyparsing python-requests
+       ```
 
-  2. Install a programming editor and a web browser, for instance FireFox and Kate:
+     - Some command line tools:
 
-     ```
-     sudo zypper install kate MozillaFirefox
-     ```
+       ```
+       sudo zypper install wget sed git
+       ```
 
-  3. Install the Python-2.7 interpreter and libraries:
+  2. If you want to be able to publish your modifications on GitHub:
+     - Get a **GitHub account at http://github.com** (unless you already have one)
+     - Configure **Git**:
+       - [Setting up Git](https://help.github.com/articles/set-up-git)
+       - [Generating SSH keys](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/#generating-a-new-ssh-key)
+     - Fork **Sahana at https://github.com/sahana/eden**
+       - [Fork a Repo](https://help.github.com/articles/fork-a-repo)
 
-     ```
-     sudo zypper install python python-lxml python-dateutil python-xlrd python-xlwt python-reportlab python-Shapely python-geos python-tweepy python-pyparsing python-requests
-     ```
+  3. Set up a local Sahana instance:
 
-  4. Install some tools:
+     - Download the setup script:
 
-     ```
-     sudo zypper install wget sed git
-     ```
+       ```
+       wget https://raw.githubusercontent.com/nursix/sahana-setup/master/dev/opensuse/sahana-dev-setup.sh
+       chmod +x sahana-dev-setup.sh
+       ```
 
-  5. Download my setup script and make it executable:
+     - Run the setup script (replace [username] with your GitHub username, or omit the `git:` URL if you don't have a Sahana fork):
 
-     ```
-     wget https://raw.githubusercontent.com/nursix/sahana-setup/master/dev/opensuse/sahana-dev-setup.sh
-     chmod +x sahana-dev-setup.sh
-     ```
+       ```
+       ./sahana-dev-setup.sh ~/sahana git://github.com/[username]/eden.git
+       ```
 
-  6. Run the setup script (replace [username] with your GitHub username, or omit the `git:` URL if you don't have a Sahana fork):
+     - Start Sahana
 
-     ```
-     ./sahana-dev-setup.sh ~/sahana git://github.com/[username]/eden.git
-     ```
+       ```
+       cd ~/sahana
+       ./run
+       ```
 
-  6. Start Sahana:
-
-     ```
-     cd sahana
-     ./run
-     ```
-
-  7. Open your web browser, and navigate to ```http://localhost:8000/eden```.
-
-If everything worked as expected, you should now see the Sahana default homepage, and be able to login as `admin@example.com` with password `testing`.
+Open your web browser, and navigate to ```http://localhost:8000/eden```. If everything worked as expected, you should now see the Sahana default homepage, and be able to login as `admin@example.com` with password `testing`.
 
 You can find the Sahana code in the `~/sahana/eden` directory. 
 
