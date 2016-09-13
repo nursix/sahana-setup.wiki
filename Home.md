@@ -4,8 +4,8 @@
 
 Find out how to...
 
+  - [[Install a Sahana production server with PostgreSQL and Cherokee|With PostgreSQL and Cherokee]] (recommended)
   - [[Install a Sahana production server with MySQL and Apache|With MySQL and Apache]]
-  - [[Install a Sahana production server with PostgreSQL and Cherokee|With PostgreSQL and Cherokee]]
   - [[Set up a development instance on OpenSuSE Linux|Developer Setup#opensuse]]
 
 or read more about...
