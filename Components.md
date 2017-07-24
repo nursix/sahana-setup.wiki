@@ -35,7 +35,7 @@ To **install** Sahana (and for later code upgrades) you need a tool called **Git
 
 **Web2py** is the web application framework that runs Sahana. It is also written in Python, and like Sahana available on GitHub.
 
-To run Sahana, you need the latest **stable version of web2py** (release), including its **PyDAL** component for database access.
+To run Sahana, you need the **2.14.6-stable version of web2py** (release), including its **PyDAL** component for database access.
 
 ## 4. Sahana Eden
 
