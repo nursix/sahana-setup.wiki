@@ -57,8 +57,6 @@ PostgreSQL additionally provides the _PostGIS_ extension to speed up mapping tas
 
 If you are planning to have users **accessing your Sahana instance from remote**, i.e. via the internet (world wide web) or an intranet, then you need a **web server** - i.e. a component that delivers web contents over the network.
 
-The web2py framework comes with a **built-in web server** (Rocket), which is sufficient for development, but lacks many of the configuration options that are needed in most production environments. 
-
-Therefore, you should install and configure a separate web server to deliver the Sahana contents over the web.
+The web2py framework comes with a **built-in web server** (Rocket), which is sufficient for developing Sahana or running it locally, but lacks many of the configuration options that are needed in most production environments. Therefore, you should install and configure a separate web server to deliver the Sahana contents over the web.
 
 Recommended front-end web servers for Sahana production systems are either **Cherokee** or **Apache HTTPd**, with their corresponding WSGI modules (Apache mod_wsgi, or Cherokee uWSGI respectively).
